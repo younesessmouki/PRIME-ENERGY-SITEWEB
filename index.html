@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PRIME ENERGY - Un système de gestion de l'énergie</title>
+<meta name="claude:search" content="Landing page commerciale de PRIME ENERGY, une solution de suivi de la consommation électrique avec mesure en temps réel, historique et facture automatique. Le visiteur découvre les fonctionnalités, le fonctionnement compteur, automate et application web, puis demande une démo. Style éditorial vert et noir avec blocs de couleur décalés, menu latéral et animations au défilement.">
+<meta name="description" content="PRIME ENERGY : mesurez votre consommation électrique en temps réel, gardez l'historique et générez vos factures automatiquement.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="loading">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 270 1500 960">
+    <path class="mk-a" d="M74.3 770.8C74.3 531.8 395.9 338 792.7 338c213.5 0 405.3 56.1 536.9 145.2C1203 360.1 976.6 278.1 718.4 278.1 321.7 278.1 0 471.8 0 710.8c0 110.4 68.6 211.1 181.5 287.5C113.6 932.2 74.3 854.3 74.3 770.8"/>
+    <path class="mk-a" d="M808 1038.3c-307.4 0-559.5-142.4-584.5-323.7-1.3 9.7-2 19.6-2 29.6 0 195.1 262.6 353.3 586.5 353.3s586.5-158.2 586.5-353.3c0-10-.7-19.8-2-29.6-25 181.3-277.1 323.7-584.5 323.7"/>
+    <path class="mk-b" d="M1420.1 605.4c-94.5-118.1-295.1-199.6-527.4-199.6-323.2 0-585.2 157.8-585.2 352.5 0 9.9.7 19.8 2 29.5 24.9-180.9 276.5-323 583.2-323 98.9 0 198.6 14.5 292.2 47 62.2 21.7 123.6 51.7 167.8 101.8 58.7 66.5 85 175.7 42.3 257-74.1 141-238.6 218.9-385.6 257.7-91.2 24-185.8 35.2-280 35.2-207.7 0-394.1-54.6-522-141.2 123.1 119.7 343.2 199.5 594.2 199.5 385.8 0 698.5-188.4 698.5-420.7 0-70.7-28.9-137.2-80-195.7"/>
+  </symbol>
+</svg>
+
+<div class="loader" aria-hidden="true">
+  <svg class="loader-mark" viewBox="0 270 1500 960"><path class="lp mk-a p0" pathLength="1" d="M74.3 770.8C74.3 531.8 395.9 338 792.7 338c213.5 0 405.3 56.1 536.9 145.2C1203 360.1 976.6 278.1 718.4 278.1 321.7 278.1 0 471.8 0 710.8c0 110.4 68.6 211.1 181.5 287.5C113.6 932.2 74.3 854.3 74.3 770.8"/><path class="lp mk-a p1" pathLength="1" d="M808 1038.3c-307.4 0-559.5-142.4-584.5-323.7-1.3 9.7-2 19.6-2 29.6 0 195.1 262.6 353.3 586.5 353.3s586.5-158.2 586.5-353.3c0-10-.7-19.8-2-29.6-25 181.3-277.1 323.7-584.5 323.7"/><path class="lp mk-b p2" pathLength="1" d="M1420.1 605.4c-94.5-118.1-295.1-199.6-527.4-199.6-323.2 0-585.2 157.8-585.2 352.5 0 9.9.7 19.8 2 29.5 24.9-180.9 276.5-323 583.2-323 98.9 0 198.6 14.5 292.2 47 62.2 21.7 123.6 51.7 167.8 101.8 58.7 66.5 85 175.7 42.3 257-74.1 141-238.6 218.9-385.6 257.7-91.2 24-185.8 35.2-280 35.2-207.7 0-394.1-54.6-522-141.2 123.1 119.7 343.2 199.5 594.2 199.5 385.8 0 698.5-188.4 698.5-420.7 0-70.7-28.9-137.2-80-195.7"/></svg>
+  <span class="loader-name"><span>PRIME ENERGY</span></span>
+  <span class="loader-tag">Power management</span></div>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="PRIME ENERGY, accueil">
+    <svg class="brand-mark"><use href="#mark"/></svg>
+    <span>PRIME ENERGY</span>
+  </a>
+  <nav class="top-nav" aria-label="Navigation">
+    <a href="#solution">La solution</a>
+    <a href="#fonctionnalites">Fonctionnalités</a>
+    <a href="#fonctionnement">Comment ça marche</a>
+    <a href="#pour-qui">Pour qui</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="top-cta" href="#contact">Contactez-nous</a>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="veil" id="veil"></div>
+<nav class="drawer" id="drawer" aria-label="Menu principal" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" type="button" aria-label="Fermer le menu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="drawer-dark" aria-hidden="true"></div>
+  <div class="drawer-accent" aria-hidden="true"></div>
+  <p class="label drawer-label">Menu</p>
+  <ul>
+    <li><a href="#solution">La solution</a></li>
+    <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+    <li><a href="#fonctionnement">Comment ça marche</a></li>
+    <li><a href="#pour-qui">Pour qui</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="drawer-foot">
+    <a class="drawer-big pill pill-fill" href="#contact">Demander une démo</a>  </div>
+</nav>
+
+<main id="top">
+
+  <section class="hero grid-lines">
+    <div class="hero-text">
+      <h1 class="lines">
+        <span class="l"><span class="thin">Maîtrisez votre énergie,</span></span>
+        <span class="l"><span>facturez</span></span>
+        <span class="l"><span>automatiquement.</span></span>
+      </h1>
+      <p class="hero-sub rv">Mesure en temps réel, historique complet et factures générées par l'automate. Plus de relevé manuel, plus d'erreur de saisie.</p>
+      <div class="actions rv">
+        <a class="pill pill-fill" href="#contact">Demander une démo</a>
+        <a class="hero-more" href="#fonctionnement">Comment ça marche <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="hero-dark"></div>
+      <div class="hero-accent" aria-hidden="true"></div>
+      <figure class="schema" aria-label="Schéma du système PRIME ENERGY : le compteur DIRIS A40 envoie les mesures à l'automate S7-1200 en Modbus RTU, l'automate les affiche dans l'application web et génère la facture">
+        <svg class="schema-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="ln" d="M34 19 H58"/>
+          <path class="ln" d="M78 36 V44 H50 V50"/>
+          <path class="flow" d="M34 19 H58"/>
+          <path class="flow f2" d="M78 36 V44 H50 V50"/>
+        </svg>
+        <div class="node n1"><img src="assets/img/compteur-diris-a40.webp" alt="Centrale de mesure Socomec DIRIS A40"><span class="cap"><b>1</b> Compteur <em>Socomec DIRIS A40</em></span></div>
+        <div class="node n2"><img src="assets/img/automate-s7-1200.webp" alt="Automate Siemens SIMATIC S7-1200 CPU 1214C sur rail DIN"><span class="cap"><b>2</b> Automate <em>Siemens S7-1200</em></span></div>
+        <div class="node n3"><figure class="screen"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/app-accueil.svg" alt="Tableau de bord de l'application PRIME ENERGY" fetchpriority="high"></figure><span class="cap"><b>3</b> Application web <em>PRIME ENERGY</em></span></div>
+        <img class="node n4" src="assets/img/facture-exemple.svg" alt="Exemple de facture générée automatiquement">
+      </figure>
+      <div class="hcard hc1" aria-hidden="true">
+        <small><i class="dot"></i>Consommation aujourd'hui</small>
+        <b><span class="hc-kwh">1 248</span> <em>kWh</em></b>
+        <span class="hc-bars"><i style="--h:40%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:80%"></i><i style="--h:66%"></i><i style="--h:92%"></i><i style="--h:74%"></i></span>
+      </div>
+      <div class="hcard hc2" aria-hidden="true">
+        <small>Coût du mois</small>
+        <b>18 420 <em>MAD</em></b>
+        <span class="hc-trend">▼ 6 % vs mois dernier</span>
+      </div>
+      <div class="hcard hc3" aria-hidden="true">
+        <small>Facteur de puissance</small>
+        <b>cos φ 0,96</b>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#solution">Défiler pour découvrir</a>
+  </section>
+
+  <div class="marquee band-stats" id="chiffres" role="region" aria-label="PRIME ENERGY en chiffres">
+    <div class="wrap band-in">
+      <div class="stat"><b><span class="count" data-to="24">24</span>h/24</b><p>Mesures enregistrées en continu par l'automate</p></div>
+      <div class="stat"><b><span class="count">0</span></b><p>Relevé manuel à faire chaque mois</p></div>
+      <div class="stat"><b><span class="count">1</span> clic</b><p>Pour sortir une facture PDF détaillée</p></div>
+      <div class="stat"><b><span class="count" data-to="100">100</span> %</b><p>De vos données gardées sur votre site</p></div>
+    </div>
+  </div>
+
+  <section class="intro grid-lines" id="solution">
+    <div class="wrap intro-in">
+      <div class="intro-text">
+        <p class="label rv">La solution</p>
+        <h2 class="lines">
+          <span class="l"><span class="thin">Toute votre consommation</span></span>
+          <span class="l"><span class="thin">électrique</span></span>
+          <span class="l"><span class="accent">visible, mesurée,</span></span>
+          <span class="l"><span class="accent">facturée.</span></span>
+        </h2>
+        <p class="rv">PRIME ENERGY relie une centrale de mesure Socomec DIRIS A40 à un automate industriel Siemens S7-1200. L'automate relève et enregistre en continu les mesures électriques de votre installation. Dans l'application web, sur PC, tablette ou smartphone, vous voyez combien vous consommez, à quelle heure et ce que ça coûte. Les factures sont ensuite établies automatiquement, sans relevé manuel.</p>
+        <a class="pill pill-line rv" href="#fonctionnalites">Découvrir les fonctionnalités</a>
+      </div>
+      <div class="collage">
+        <div class="block block-mist"></div>
+        <figure class="ph ph-main rv-img"><img src="assets/img/solution-technicien.webp" alt="Technicien câblant une armoire équipée d'un automate Siemens S7-1200 et d'une centrale Socomec DIRIS A40" loading="lazy"></figure>
+        <figure class="ph ph-top rv-img"><img src="assets/img/solution-compteur.webp" alt="Centrale de mesure Socomec DIRIS A40 installée en façade d'armoire" loading="lazy"></figure>
+        <figure class="ph ph-bot rv-img"><img src="assets/img/solution-automate.webp" alt="Automate Siemens S7-1200 câblé dans une armoire électrique" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="stack edge" id="fonctionnalites">
+    <div class="wrap stack-head">
+      <p class="label light rv">Fonctionnalités</p>
+      <h2 class="lines light">
+        <span class="l"><span class="thin">Trois modules,</span></span>
+        <span class="l"><span>une seule <span class="accent">application.</span></span></span>
+      </h2>
+    </div>
+    <div class="wrap stack-list" id="stackList"></div>
+  </section>
+
+  <section class="how grid-lines" id="fonctionnement">
+    <svg class="circles" viewBox="0 0 800 600" aria-hidden="true"><circle cx="230" cy="220" r="180"/><circle cx="470" cy="330" r="140"/><circle cx="640" cy="470" r="46"/><circle cx="120" cy="520" r="30"/></svg>
+    <div class="wrap">
+      <div class="how-head">
+        <p class="label rv">Comment ça marche</p>
+        <h2 class="lines">
+          <span class="l"><span class="thin">Trois éléments,</span></span>
+          <span class="l"><span class="accent">zéro saisie manuelle.</span></span>
+        </h2>
+      </div>
+      <div class="sch sch-m rv-sch">
+        <svg viewBox="0 0 360 910" role="img" aria-labelledby="schTm">
+          <title id="schTm">Schéma PRIME ENERGY : les compteurs Socomec DIRIS A40 envoient leurs mesures à l'automate Siemens S7-1200, qui héberge l'application web consultable sur PC, tablette et smartphone, établit les factures PDF et produit les rapports.</title>
+          <path id="q1" class="s-line" pathLength="1" style="--d:.35s" d="M90 160 L165 250"/>
+          <path id="q2" class="s-line" pathLength="1" style="--d:.45s" d="M270 160 L195 250"/>
+          <path id="q3" class="s-line" pathLength="1" style="--d:.95s" d="M180 440 L180 500"/>
+          <path id="q4" class="s-line" pathLength="1" style="--d:1.4s" d="M128 576 L70 640"/>
+          <path id="q5" class="s-line" pathLength="1" style="--d:1.4s" d="M232 576 L290 640"/>
+          <path id="q6" class="s-line" pathLength="1" style="--d:1.4s" d="M180 576 L180 770"/>
+          <g class="s-ends">
+            <circle class="s-o" style="--d:.3s" cx="90" cy="160" r="7"/><circle class="s-f" style="--d:.7s" cx="165" cy="250" r="6"/>
+            <circle class="s-o" style="--d:.4s" cx="270" cy="160" r="7"/><circle class="s-f" style="--d:.8s" cx="195" cy="250" r="6"/>
+            <circle class="s-o" style="--d:.9s" cx="180" cy="440" r="7"/><circle class="s-f" style="--d:1.25s" cx="180" cy="500" r="6"/>
+            <circle class="s-f" style="--d:1.35s" cx="128" cy="576" r="6"/><circle class="s-o" style="--d:1.75s" cx="70" cy="640" r="7"/>
+            <circle class="s-f" style="--d:1.35s" cx="232" cy="576" r="6"/><circle class="s-o" style="--d:1.75s" cx="290" cy="640" r="7"/>
+            <circle class="s-f" style="--d:1.35s" cx="180" cy="576" r="6"/><circle class="s-o" style="--d:1.9s" cx="180" cy="770" r="7"/>
+          </g>
+          <g class="s-pks">
+            <circle class="s-pk" r="4.5"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#q1"/></animateMotion></circle>
+            <circle class="s-pk" r="4.5"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#q2"/></animateMotion></circle>
+            <circle class="s-pk" r="4.5"><animateMotion dur="1.4s" begin=".3s" repeatCount="indefinite"><mpath href="#q3"/></animateMotion></circle>
+            <circle class="s-pk" r="4.5"><animateMotion dur="1.6s" begin=".7s" repeatCount="indefinite"><mpath href="#q4"/></animateMotion></circle>
+            <circle class="s-pk" r="4.5"><animateMotion dur="1.6s" begin="1.1s" repeatCount="indefinite"><mpath href="#q5"/></animateMotion></circle>
+            <circle class="s-pk" r="4.5"><animateMotion dur="2s" begin=".2s" repeatCount="indefinite"><mpath href="#q6"/></animateMotion></circle>
+          </g>
+          <!-- compteur -->
+          <g transform="translate(54,70) scale(.8)"><g class="s-node" style="--d:.1s">
+            <text class="s-t" x="45" y="-40">Compteur</text><text class="s-s" x="45" y="-18">Socomec DIRIS A40</text>
+            <rect class="i-body" x="2" y="2" width="86" height="86" rx="10"/><rect class="i-screen" x="14" y="14" width="62" height="36" rx="4"/>
+            <path class="i-txt" d="M22 25h30M22 33h22M22 41h36"/>
+            <circle class="i-btn" cx="20" cy="68" r="5"/><circle class="i-btn" cx="35" cy="68" r="5"/><circle class="i-btn" cx="50" cy="68" r="5"/><circle class="i-btn" cx="65" cy="68" r="5"/>
+          </g></g>
+          <!-- autres compteurs -->
+          <g transform="translate(234,70) scale(.8)"><g class="s-node" style="--d:.2s">
+            <text class="s-t" x="45" y="-40">Autres compteurs</text><text class="s-s" x="45" y="-18">Même liaison RS485</text>
+            <rect class="i-body" x="2" y="2" width="86" height="86" rx="10"/><rect class="i-screen" x="14" y="14" width="62" height="36" rx="4"/>
+            <path class="i-txt" d="M22 25h30M22 33h22M22 41h36"/>
+            <circle class="i-btn" cx="20" cy="68" r="5"/><circle class="i-btn" cx="35" cy="68" r="5"/><circle class="i-btn" cx="50" cy="68" r="5"/><circle class="i-btn" cx="65" cy="68" r="5"/>
+            <circle class="i-badge" cx="86" cy="4" r="14"/><path class="i-plus" d="M86 -3v14M79 4h14"/>
+          </g></g>
+          <!-- automate -->
+          <circle class="s-ring" cx="180" cy="318" r="72"/>
+          <g transform="translate(120,262)"><g class="s-node" style="--d:.6s">
+            <rect class="i-body" x="0" y="8" width="120" height="96" rx="9"/>
+            <g class="i-pins"><rect x="10" y="0" width="9" height="12" rx="2"/><rect x="23" y="0" width="9" height="12" rx="2"/><rect x="36" y="0" width="9" height="12" rx="2"/><rect x="49" y="0" width="9" height="12" rx="2"/><rect x="62" y="0" width="9" height="12" rx="2"/><rect x="75" y="0" width="9" height="12" rx="2"/><rect x="94" y="0" width="9" height="12" rx="2"/><rect x="106" y="0" width="9" height="12" rx="2"/></g>
+            <path class="i-line" d="M88 8v96"/>
+            <rect class="i-logo" x="12" y="22" width="36" height="9" rx="2"/>
+            <rect class="i-cover" x="30" y="44" width="48" height="44" rx="3"/>
+            <circle class="s-led" cx="18" cy="52" r="3.5"/><circle class="s-led" cx="18" cy="64" r="3.5"/><circle class="s-led" cx="18" cy="76" r="3.5"/>
+            <circle class="s-led" cx="104" cy="34" r="3"/><circle class="s-led" cx="104" cy="46" r="3"/><circle class="s-led" cx="104" cy="58" r="3"/><circle class="s-led" cx="104" cy="70" r="3"/><circle class="s-led" cx="104" cy="82" r="3"/>
+            <text class="s-t" x="60" y="140">Automate</text><text class="s-s" x="60" y="160">Siemens S7-1200</text>
+          </g></g>
+          <!-- application web -->
+          <g class="s-node" style="--d:1.1s"><text class="s-hub" x="180" y="534">Application web</text><text class="s-s" x="180" y="556">PRIME ENERGY</text></g>
+          <!-- appareils -->
+          <g transform="translate(22,702) scale(.8)"><g class="s-node" style="--d:1.65s">
+            <text class="s-t" x="60" y="-32">PC · Tablette</text><text class="s-s" x="60" y="-12">Smartphone</text>
+            <rect class="i-body" x="4" y="4" width="96" height="64" rx="6"/><rect class="i-screen" x="12" y="12" width="80" height="48" rx="3"/>
+            <path class="i-bars" d="M24 50v-12M36 50v-20M48 50v-8M60 50v-16"/>
+            <path class="i-line" d="M44 68l-4 16h24l-4-16"/>
+            <rect class="i-body" x="88" y="38" width="28" height="50" rx="5"/><rect class="i-screen" x="93" y="45" width="18" height="32" rx="2"/>
+          </g></g>
+          <!-- facture -->
+          <g transform="translate(254,702) scale(.8)"><g class="s-node" style="--d:1.65s">
+            <text class="s-t" x="45" y="-40">Facture PDF</text><text class="s-s" x="45" y="-18">Automatique</text>
+            <path class="i-body" d="M14 2H60L80 22V88H14Z"/><path class="i-line" d="M60 2V22H80"/>
+            <path class="i-line" d="M24 38H68M24 48H58M24 58H68"/>
+            <rect class="i-logo" x="44" y="68" width="26" height="11" rx="2"/>
+          </g></g>
+          <!-- rapports -->
+          <g transform="translate(144,830) scale(.8)"><g class="s-node" style="--d:2s">
+            <text class="s-t" x="45" y="-40">Rapports PDF</text><text class="s-s" x="45" y="-18">Historique jour · mois · année</text>
+            <rect class="i-body" x="2" y="6" width="86" height="76" rx="8"/>
+            <path class="i-bars" d="M18 70v-16M33 70v-28M48 70v-20M63 70v-36"/>
+            <path class="i-line" d="M16 40l16-10 15 6 25-18"/>
+          </g></g>
+        </svg>
+      </div>
+      <div class="sch sch-d rv-sch">
+        <svg viewBox="0 0 1100 600" role="img" aria-labelledby="schT">
+          <title id="schT">Schéma PRIME ENERGY : les compteurs Socomec DIRIS A40 envoient leurs mesures à l'automate Siemens S7-1200, qui héberge l'application web consultable sur PC, tablette et smartphone, établit les factures PDF et conserve l'historique pour les rapports.</title>
+          <g transform="translate(0,50)">
+            <!-- liaisons -->
+            <path id="p1" class="s-line" pathLength="1" style="--d:.35s" d="M180 205 L330 275"/>
+            <path id="p2" class="s-line" pathLength="1" style="--d:.45s" d="M180 455 L330 345"/>
+            <path id="p3" class="s-line" pathLength="1" style="--d:.95s" d="M490 310 L592 310"/>
+            <path id="p4" class="s-line" pathLength="1" style="--d:1.4s" d="M720 282 L720 175"/>
+            <path id="p5" class="s-line" pathLength="1" style="--d:1.4s" d="M848 310 H955 Q1000 310 1000 265 V215"/>
+            <path id="p6" class="s-line" pathLength="1" style="--d:1.4s" d="M720 364 L720 428"/>
+            <path id="p7" class="s-line" pathLength="1" style="--d:1.85s" d="M800 457 L940 457"/>
+            <!-- extrémités : cercle ouvert côté équipement, point plein côté hub -->
+            <g class="s-ends">
+              <circle class="s-o" style="--d:.3s" cx="180" cy="205" r="8"/><circle class="s-f" style="--d:.7s" cx="330" cy="275" r="7"/>
+              <circle class="s-o" style="--d:.4s" cx="180" cy="455" r="8"/><circle class="s-f" style="--d:.8s" cx="330" cy="345" r="7"/>
+              <circle class="s-o" style="--d:.9s" cx="490" cy="310" r="8"/><circle class="s-f" style="--d:1.25s" cx="592" cy="310" r="7"/>
+              <circle class="s-f" style="--d:1.35s" cx="720" cy="282" r="7"/><circle class="s-o" style="--d:1.75s" cx="720" cy="175" r="8"/>
+              <circle class="s-o" style="--d:1.35s" cx="848" cy="310" r="8"/><circle class="s-o" style="--d:1.75s" cx="1000" cy="215" r="8"/>
+              <circle class="s-f" style="--d:1.35s" cx="720" cy="364" r="7"/><circle class="s-f" style="--d:1.75s" cx="720" cy="428" r="7"/>
+              <circle class="s-o" style="--d:1.8s" cx="800" cy="457" r="8"/><circle class="s-o" style="--d:2.2s" cx="940" cy="457" r="8"/>
+            </g>
+            <!-- paquets de données -->
+            <g class="s-pks">
+              <circle class="s-pk" r="5"><animateMotion dur="2.2s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+              <circle class="s-pk" r="5"><animateMotion dur="2.2s" begin="1.1s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+              <circle class="s-pk" r="5"><animateMotion dur="1.8s" begin=".4s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+              <circle class="s-pk" r="5"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+              <circle class="s-pk" r="5"><animateMotion dur="2.4s" begin="1.3s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+              <circle class="s-pk" r="5"><animateMotion dur="1.8s" begin=".2s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
+              <circle class="s-pk" r="5"><animateMotion dur="1.9s" begin="1s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+            </g>
+            <!-- compteur 1 -->
+            <g transform="translate(60,100)"><g class="s-node" style="--d:.1s">
+              <text class="s-t" x="45" y="-40">Compteur</text><text class="s-s" x="45" y="-18">Socomec DIRIS A40</text>
+              <rect class="i-body" x="2" y="2" width="86" height="86" rx="10"/><rect class="i-screen" x="14" y="14" width="62" height="36" rx="4"/>
+              <path class="i-txt" d="M22 25h30M22 33h22M22 41h36"/>
+              <circle class="i-btn" cx="20" cy="68" r="5"/><circle class="i-btn" cx="35" cy="68" r="5"/><circle class="i-btn" cx="50" cy="68" r="5"/><circle class="i-btn" cx="65" cy="68" r="5"/>
+            </g></g>
+            <!-- compteurs additionnels -->
+            <g transform="translate(60,410)"><g class="s-node" style="--d:.2s">
+              <text class="s-t" x="45" y="-40">Compteurs additionnels</text><text class="s-s" x="45" y="-18">Même liaison RS485</text>
+              <rect class="i-body" x="2" y="2" width="86" height="86" rx="10"/><rect class="i-screen" x="14" y="14" width="62" height="36" rx="4"/>
+              <path class="i-txt" d="M22 25h30M22 33h22M22 41h36"/>
+              <circle class="i-btn" cx="20" cy="68" r="5"/><circle class="i-btn" cx="35" cy="68" r="5"/><circle class="i-btn" cx="50" cy="68" r="5"/><circle class="i-btn" cx="65" cy="68" r="5"/>
+              <circle class="i-badge" cx="86" cy="4" r="14"/><path class="i-plus" d="M86 -3v14M79 4h14"/>
+            </g></g>
+            <!-- automate (hub) -->
+            <circle class="s-ring" cx="405" cy="310" r="78"/>
+            <g transform="translate(345,255)"><g class="s-node" style="--d:.6s">
+              <rect class="i-body" x="0" y="8" width="120" height="96" rx="9"/>
+              <g class="i-pins"><rect x="10" y="0" width="9" height="12" rx="2"/><rect x="23" y="0" width="9" height="12" rx="2"/><rect x="36" y="0" width="9" height="12" rx="2"/><rect x="49" y="0" width="9" height="12" rx="2"/><rect x="62" y="0" width="9" height="12" rx="2"/><rect x="75" y="0" width="9" height="12" rx="2"/><rect x="94" y="0" width="9" height="12" rx="2"/><rect x="106" y="0" width="9" height="12" rx="2"/></g>
+              <path class="i-line" d="M88 8v96"/>
+              <rect class="i-logo" x="12" y="22" width="36" height="9" rx="2"/>
+              <rect class="i-cover" x="30" y="44" width="48" height="44" rx="3"/>
+              <circle class="s-led" cx="18" cy="52" r="3.5"/><circle class="s-led" cx="18" cy="64" r="3.5"/><circle class="s-led" cx="18" cy="76" r="3.5"/>
+              <circle class="s-led" cx="104" cy="34" r="3"/><circle class="s-led" cx="104" cy="46" r="3"/><circle class="s-led" cx="104" cy="58" r="3"/><circle class="s-led" cx="104" cy="70" r="3"/><circle class="s-led" cx="104" cy="82" r="3"/>
+              <text class="s-t" x="60" y="140">Automate</text><text class="s-s" x="60" y="162">Siemens S7-1200</text>
+            </g></g>
+            <!-- application web (hub texte) -->
+            <g class="s-node" style="--d:1.1s"><text class="s-hub" x="720" y="318">Application web</text><text class="s-s" x="720" y="342">PRIME ENERGY</text></g>
+            <!-- appareils -->
+            <g transform="translate(660,60)"><g class="s-node" style="--d:1.65s">
+              <text class="s-t" x="60" y="-32">PC · Tablette · Smartphone</text><text class="s-s" x="60" y="-12">Dans un navigateur</text>
+              <rect class="i-body" x="4" y="4" width="96" height="64" rx="6"/><rect class="i-screen" x="12" y="12" width="80" height="48" rx="3"/>
+              <path class="i-bars" d="M24 50v-12M36 50v-20M48 50v-8M60 50v-16"/>
+              <path class="i-line" d="M44 68l-4 16h24l-4-16"/>
+              <rect class="i-body" x="88" y="38" width="28" height="50" rx="5"/><rect class="i-screen" x="93" y="45" width="18" height="32" rx="2"/>
+            </g></g>
+            <!-- facture -->
+            <g transform="translate(955,110)"><g class="s-node" style="--d:1.65s">
+              <text class="s-t" x="45" y="-40">Facture PDF</text><text class="s-s" x="45" y="-18">Établie automatiquement</text>
+              <path class="i-body" d="M14 2H60L80 22V88H14Z"/><path class="i-line" d="M60 2V22H80"/>
+              <path class="i-line" d="M24 38H68M24 48H58M24 58H68"/>
+              <rect class="i-logo" x="44" y="68" width="26" height="11" rx="2"/>
+            </g></g>
+            <!-- historique (hub texte) -->
+            <g class="s-node" style="--d:1.65s"><text class="s-hub sm" x="720" y="465">Historique</text></g>
+            <!-- rapports -->
+            <g transform="translate(955,410)"><g class="s-node" style="--d:2.05s">
+              <text class="s-t" x="45" y="-40">Rapports PDF</text><text class="s-s" x="45" y="-18">Jour · mois · année</text>
+              <rect class="i-body" x="2" y="6" width="86" height="76" rx="8"/>
+              <path class="i-bars" d="M18 70v-16M33 70v-28M48 70v-20M63 70v-36"/>
+              <path class="i-line" d="M16 40l16-10 15 6 25-18"/>
+            </g></g>
+          </g>
+        </svg>
+      </div>
+      <div class="flow rv-flow" id="steps" role="group" aria-label="Fonctionnement : compteur, automate, application web"></div>
+    </div>
+  </section>
+
+  <section class="why edge" id="avantages">
+    <div class="wrap why-in">
+      <div class="why-head">
+        <p class="label light rv">Pourquoi PRIME ENERGY</p>
+        <h2 class="lines light">
+          <span class="l"><span class="thin">Moins de temps perdu,</span></span>
+          <span class="l"><span>plus de contrôle.</span></span>
+        </h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-i rv"><span>01</span><h3>Fini les relevés à la main</h3><p>Plus besoin d'aller lire le compteur chaque mois. L'automate enregistre les index lui-même, donc il n'y a plus d'erreur de lecture ou de saisie.</p></div>
+        <div class="why-i rv"><span>02</span><h3>Une facture prête en un clic</h3><p>Choisissez la période : l'application calcule l'énergie par tranche horaire, les redevances et la TVA, puis sort la facture en PDF.</p></div>
+        <div class="why-i rv"><span>03</span><h3>Vos données restent chez vous</h3><p>L'historique est enregistré dans l'automate, sur votre site. L'application fonctionne sur votre réseau, sans abonnement à un service cloud.</p></div>
+        <div class="why-i rv"><span>04</span><h3>Du matériel industriel fiable</h3><p>La centrale Socomec et l'automate Siemens sont du matériel industriel, conçu pour fonctionner 24h/24 dans une armoire électrique pendant des années.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="who" id="pour-qui">
+    <div class="wrap who-head">
+      <p class="label rv">Pour qui</p>
+      <h2 class="lines">
+        <span class="l"><span class="thin">Partout où l'électricité</span></span>
+        <span class="l"><span class="accent">doit être suivie et refacturée.</span></span>
+      </h2>
+    </div>
+    <div id="whoList"></div>
+  </section>
+
+
+  <section class="proc" id="installation">
+    <div class="wrap proc-in">
+      <div class="proc-head">
+        <p class="label light rv">Installation</p>
+        <h2 class="lines light">
+          <span class="l"><span class="thin">De la visite</span></span>
+          <span class="l"><span>à la première facture.</span></span>
+        </h2>
+        <p class="rv">Nous fournissons le matériel et nous assurons le câblage, la programmation et la mise en service. Vous n'avez rien à installer vous-même.</p>
+      </div>
+      <ol class="proc-list">
+        <li class="rv"><span>1</span><div><h3>Visite du site</h3><p>Nous étudions votre tableau électrique, le nombre de départs à suivre et votre tarif d'électricité.</p></div></li>
+        <li class="rv"><span>2</span><div><h3>Installation du matériel</h3><p>Pose du compteur DIRIS A40 et de l'automate S7-1200, câblage RS485 et raccordement au réseau du site.</p></div></li>
+        <li class="rv"><span>3</span><div><h3>Configuration</h3><p>Paramétrage de votre tarif (tranches horaires, redevances, TVA) et des informations qui figurent sur la facture.</p></div></li>
+        <li class="rv"><span>4</span><div><h3>Mise en service et formation</h3><p>Nous vérifions les mesures avec vous et vous montrons comment lire les courbes et sortir une facture.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact edge" id="contact">
+    <div class="wrap contact-in">
+      <div>
+        <p class="label rv">Contact</p>
+        <h2 class="lines">
+          <span class="l"><span class="thin">Voyons votre site,</span></span>
+          <span class="l"><span class="accent">démo sur rendez-vous.</span></span>
+        </h2>
+        <p class="rv">Dites-nous où se trouve votre installation et combien de compteurs vous souhaitez suivre. Nous revenons vers vous avec une proposition.</p>
+        <ul class="facts rv">
+          <li><b>Téléphone</b><span><a href="tel:+212666641272">+212 666-641272</a></span></li>
+          <li><b>E-mail</b><span><a href="mailto:contact@prime-energy.ma">contact@prime-energy.ma</a></span></li>
+          <li><b>Adresse</b><span>10 rue Zaid Ibn Rifaa (ex Zurich), 3<sup>e</sup> étage, Maârif, Casablanca</span></li>
+        </ul>
+      </div>
+      <form class="form rv" id="form" novalidate>
+        <label>Nom<input name="nom" autocomplete="name" required></label>
+        <label>Société<input name="societe" autocomplete="organization"></label>
+        <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
+        <label>Votre besoin<textarea name="msg" rows="4"></textarea></label>
+        <button class="pill pill-fill" type="submit">Envoyer sur WhatsApp</button>
+        <p class="form-note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-head">
+      <a class="foot-logo" href="#top" aria-label="PRIME ENERGY, retour en haut"><svg class="brand-mark"><use href="#mark"/></svg><span><b>PRIME ENERGY</b><small>Power management</small></span></a>
+      <p>Mesurez, suivez et facturez votre électricité, sans relevé manuel.</p>
+    </div>
+    <div class="foot-body">
+    <div class="foot-grid">
+      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Téléphone / WhatsApp</small><b><a href="tel:+212666641272">+212 666-641272</a></b></div></div>
+      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small>E-mail</small><b><a href="mailto:contact@prime-energy.ma">contact@prime-energy.ma</a></b></div></div>
+      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Adresse</small><b><a href="https://www.google.com/maps/search/?api=1&amp;query=10+rue+Zaid+Ibn+Rifaa+Maarif+Casablanca" target="_blank" rel="noopener">10 rue Zaid Ibn Rifaa (ex Zurich), 3<sup>e</sup> étage, Maârif, Casablanca, Maroc</a></b></div></div>
+      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M9 17h6"/></svg></span><div><small>Société mère</small><b><a href="https://primeautomation.ma" target="_blank" rel="noopener">PRIM AUTOMATION SERVICES</a></b></div></div>
+    </div>
+      <div class="foot-map"><iframe title="Plan d'accès : 10 rue Zaid Ibn Rifaa, Maârif, Casablanca" src="https://www.google.com/maps?q=10+rue+Zaid+Ibn+Rifaa,+Maarif,+Casablanca&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+    </div>
+    <p class="foot-copy">© 2026 PRIME ENERGY · Tous droits réservés</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu de l'image" aria-hidden="true">
+  <button class="lb-close" id="lbClose" type="button" aria-label="Fermer l'aperçu"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <figure class="lb-fig"><img id="lbImg" src="" alt=""></figure>
+</div>
+
+<a class="to-top" id="toTop" href="#top" aria-label="Retour en haut de la page"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
