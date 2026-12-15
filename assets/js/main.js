@@ -39,6 +39,8 @@
       t1: 'Stations', t2: '& sites techniques', p: "Stations de pompage ou de traitement : contrôlez sur place, sur l'écran tactile, la puissance, le cos φ et la consommation du jour, et gardez un rapport de chaque mois." }
   ];
   const I = 'assets/img/';
+  const DIM = {"app-facturation.webp":[1600,1004],"app-rapports.webp":[1600,1000],"app-tableau-de-bord.webp":[1600,1000],"how-automate.webp":[900,830],"how-compteur.webp":[546,562],"ihm-energie.webp":[1600,938],"ihm-mesures.webp":[1600,938],"pourqui-immeuble.webp":[820,579],"pourqui-industrie.webp":[1000,753],"pourqui-station.webp":[1000,800],"estimation-facture-mt.svg":[620,877]};
+  const wh = f => DIM[f] ? ` width="${DIM[f][0]}" height="${DIM[f][1]}" decoding="async"` : '';
 
   document.getElementById('stackList').innerHTML = cards.map((c, i) => `
     <article class="card rv-diag ${c.cls}" style="--i:${i}">
@@ -48,13 +50,13 @@
         <ul>${c.li.map(x => `<li>${x}</li>`).join('')}</ul>
         <a class="pill pill-line" href="#contact">Voir une démo</a>
       </div>
-      <div class="card-img"><figure class="screen${c.panel ? ' panel' : ''}">${c.panel ? '' : '<div class="bar"><i></i><i></i><i></i></div>'}<img class="zoomable" src="${I + c.img}" alt="${c.alt}" loading="lazy"></figure>${c.doc ? `<img class="doc zoomable" src="${I + c.doc}" alt="${c.docAlt}" loading="lazy">` : ''}<button class="zoom-btn" type="button" data-src="${I + c.img}" data-alt="${c.alt}"><span class="zb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="zb-t">Voir l'image</span></button></div>
+      <div class="card-img"><figure class="screen${c.panel ? ' panel' : ''}">${c.panel ? '' : '<div class="bar"><i></i><i></i><i></i></div>'}<img class="zoomable" src="${I + c.img}"${wh(c.img)} alt="${c.alt}" loading="lazy"></figure>${c.doc ? `<img class="doc zoomable" src="${I + c.doc}"${wh(c.doc)} alt="${c.docAlt}" loading="lazy">` : ''}<button class="zoom-btn" type="button" data-src="${I + c.img}"${wh(c.img)} data-alt="${c.alt}"><span class="zb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="zb-t">Voir l'image</span></button></div>
     </article>`).join('');
 
   // "Comment ça marche": animated schema (media row with data links, text row below)
   const media = s => s.app
-    ? `<div class="flow-media app"><div class="bar"><i></i><i></i><i></i></div><img src="${I + s.img}" alt="${s.alt}" loading="lazy"></div>`
-    : `<div class="flow-media${s.product ? ' product' : ''}"><img src="${I + s.img}" alt="${s.alt}" loading="lazy"></div>`;
+    ? `<div class="flow-media app"><div class="bar"><i></i><i></i><i></i></div><img src="${I + s.img}"${wh(s.img)} alt="${s.alt}" loading="lazy"></div>`
+    : `<div class="flow-media${s.product ? ' product' : ''}"><img src="${I + s.img}"${wh(s.img)} alt="${s.alt}" loading="lazy"></div>`;
   const link = k => `<div class="flow-link l${k}" aria-hidden="true"><span class="track"></span><i></i><i></i><i></i></div>`;
   document.getElementById('steps').innerHTML =
     steps.map((s, i) => `<div class="flow-m m${i + 1}">${media(s)}<span class="flow-glow"></span></div>${i < 2 ? link(i + 1) : ''}`).join('') +
@@ -63,7 +65,7 @@
   document.getElementById('whoList').innerHTML = who.map(w => `
     <div class="wrap row ${w.cls}">
       <div class="row-blk"></div>
-      <figure class="row-img rv-img"><img src="${I + w.img}" alt="${w.alt}" loading="lazy"></figure>
+      <figure class="row-img rv-img"><img src="${I + w.img}"${wh(w.img)} alt="${w.alt}" loading="lazy"></figure>
       <div class="row-text">
         <h3 class="lines"><span class="l"><span class="thin">${w.t1}</span></span><span class="l"><span class="accent">${w.t2}</span></span></h3>
         <p class="rv">${w.p}</p>
@@ -77,8 +79,8 @@
   // loader -> hero expanding reveal
   const start = () => { body.classList.add('ready'); body.classList.remove('loading'); };
   if (reduce) start();
-  else addEventListener('load', () => setTimeout(start, Math.max(200, 1300 - performance.now())));
-  setTimeout(start, 3000);
+  else (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(start, Math.max(0, 650 - performance.now())));
+  setTimeout(start, 1800);
 
   // reveal on scroll, replayed both ways: an element plays when it enters the screen
   // and resets only once it is fully off screen (clip-path hides the box, so we measure position ourselves)

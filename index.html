@@ -7,9 +7,8 @@
 <meta name="claude:search" content="Landing page commerciale de PRIME ENERGY, une solution de supervision de l'énergie électrique pour les sites raccordés en moyenne tension : centrale de mesure DIRIS, automate Siemens S7-1200, écran tactile (IHM) sur site et application web sur le réseau du site. Le visiteur découvre les mesures en temps réel, le bilan par poste horaire, les rapports PDF et l'estimation de la facture MT, puis demande une démo. Style éditorial vert et noir avec blocs de couleur décalés, menu latéral et animations au défilement.">
 <meta name="description" content="PRIME ENERGY supervise l'énergie électrique des sites en moyenne tension : mesures en temps réel, bilan par poste horaire, rapports PDF et estimation de la facture MT, sur écran tactile et application web.">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/source-sans-3-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/app-tableau-de-bord.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body class="loading">
@@ -85,10 +84,10 @@
           <path class="flow" d="M34 19 H58"/>
           <path class="flow f2" d="M78 36 V44 H50 V50"/>
         </svg>
-        <div class="node n1"><img src="assets/img/compteur-diris-a40.webp" alt="Centrale de mesure Socomec DIRIS A40"><span class="cap"><b>1</b> Centrale de mesure <em>Socomec DIRIS A40</em></span></div>
-        <div class="node n2"><img src="assets/img/automate-s7-1200.webp" alt="Automate Siemens SIMATIC S7-1200 CPU 1214C sur rail DIN"><span class="cap"><b>2</b> Automate <em>Siemens S7-1200</em></span></div>
-        <div class="node n3"><figure class="screen"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/app-tableau-de-bord.webp" alt="Tableau de bord énergétique de l'application web PRIME ENERGY" fetchpriority="high"></figure><span class="cap"><b>3</b> Application web <em>PRIME ENERGY</em></span></div>
-        <img class="node n4" src="assets/img/estimation-facture-mt.svg" alt="Exemple d'estimation de facturation MT en PDF, document non contractuel">
+        <div class="node n1"><img src="assets/img/compteur-diris-a40.webp" width="800" height="800" alt="Centrale de mesure Socomec DIRIS A40"><span class="cap"><b>1</b> Centrale de mesure <em>Socomec DIRIS A40</em></span></div>
+        <div class="node n2"><img src="assets/img/automate-s7-1200.webp" width="1000" height="753" alt="Automate Siemens SIMATIC S7-1200 CPU 1214C sur rail DIN"><span class="cap"><b>2</b> Automate <em>Siemens S7-1200</em></span></div>
+        <div class="node n3"><figure class="screen"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/app-tableau-de-bord.webp" width="1600" height="1000" alt="Tableau de bord énergétique de l'application web PRIME ENERGY" fetchpriority="high"></figure><span class="cap"><b>3</b> Application web <em>PRIME ENERGY</em></span></div>
+        <img class="node n4" src="assets/img/estimation-facture-mt.svg" width="620" height="877" alt="Exemple d'estimation de facturation MT en PDF, document non contractuel">
       </figure>
       <div class="hcard hc1" aria-hidden="true">
         <small><i class="dot"></i>Énergie du jour</small>
@@ -132,9 +131,9 @@
       </div>
       <div class="collage">
         <div class="block block-mist"></div>
-        <figure class="ph ph-main rv-img"><img src="assets/img/solution-technicien.webp" alt="Technicien câblant une armoire équipée d'un automate Siemens S7-1200 et d'une centrale Socomec DIRIS A40" loading="lazy"></figure>
-        <figure class="ph ph-top rv-img"><img src="assets/img/solution-compteur.webp" alt="Centrale de mesure Socomec DIRIS A40 installée en façade d'armoire" loading="lazy"></figure>
-        <figure class="ph ph-bot rv-img"><img src="assets/img/solution-automate.webp" alt="Automate Siemens S7-1200 câblé dans une armoire électrique" loading="lazy"></figure>
+        <figure class="ph ph-main rv-img"><img src="assets/img/solution-technicien.webp" width="900" height="1125" alt="Technicien câblant une armoire équipée d'un automate Siemens S7-1200 et d'une centrale Socomec DIRIS A40" loading="lazy" decoding="async"></figure>
+        <figure class="ph ph-top rv-img"><img src="assets/img/solution-compteur.webp" width="700" height="700" alt="Centrale de mesure Socomec DIRIS A40 installée en façade d'armoire" loading="lazy" decoding="async"></figure>
+        <figure class="ph ph-bot rv-img"><img src="assets/img/solution-automate.webp" width="900" height="678" alt="Automate Siemens S7-1200 câblé dans une armoire électrique" loading="lazy" decoding="async"></figure>
       </div>
     </div>
   </section>
@@ -431,6 +430,6 @@
 
 <a class="to-top" id="toTop" href="#top" aria-label="Retour en haut de la page"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>
