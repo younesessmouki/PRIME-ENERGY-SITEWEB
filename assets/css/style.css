@@ -957,3 +957,4 @@ main section:not(.hero) .pill,.form .pill{min-height:40px;padding:0 20px;font-si
 @media (max-width:560px){.feat-head h2{font-size:25px}}
 @media (min-width:981px){.feat-head h2{font-size:clamp(28px,2.5vw,36px)}}
 .feat-ic{background:none;color:var(--g);width:40px;height:40px;place-content:start}.feat-ic svg{width:34px;height:34px;stroke-width:1.9}.feat-i{grid-template-columns:40px minmax(0,1fr)}
+.intro p.label,.row-text p.label{font-size:11.5px;line-height:1}@media (max-width:560px){.intro p.label,.row-text p.label{font-size:10.5px}}
