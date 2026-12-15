@@ -169,7 +169,13 @@
   form.addEventListener('submit', e => {
     e.preventDefault();
     const f = e.target, note = document.getElementById('formNote');
-    const nom = f.nom.value.trim(), soc = f.societe.value.trim(), msg = f.msg.value.trim();
+    // anti-spam: hidden honeypot field + 20 s between two sends
+    if (f.website.value) return;
+    const now = Date.now();
+    if (now - (form.lastSend || 0) < 20000) { note.classList.add('err'); note.textContent = 'Merci de patienter quelques secondes avant un nouvel envoi.'; return; }
+    // keep plain text only: no control characters, limited length
+    const clean = (v, max) => v.replace(/[\u0000-\u0008\u000B-\u001F\u007F<>]/g, '').trim().slice(0, max);
+    const nom = clean(f.nom.value, 80), soc = clean(f.societe.value, 100), msg = clean(f.msg.value, 800);
     note.classList.remove('err');
     if (!nom || !f.tel.value.trim()) { note.classList.add('err'); note.textContent = 'Merci d’indiquer votre nom et votre téléphone.'; (nom ? f.tel : f.nom).focus(); return; }
     const tel = cleanPhone(f.tel.value);
@@ -182,6 +188,7 @@
     const details = [`Nom : ${nom}`, soc && `Société : ${soc}`, `Téléphone : ${tel}`, msg && `Besoin : ${msg}`].filter(Boolean);
     const text = 'Bonjour PRIME ENERGY, je souhaite une démo.\n\n' + details.join('\n');
     const url = `https://wa.me/212666641272?text=${encodeURIComponent(text)}`;
+    form.lastSend = now;
     const w = window.open(url, '_blank');
     if (w) w.opener = null; else location.href = url;
     note.textContent = 'WhatsApp s’ouvre avec votre demande : appuyez sur Envoyer pour nous la transmettre.';

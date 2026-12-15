@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://www.google.com https://maps.google.com; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>PRIME ENERGY - Supervision de l'énergie électrique</title>
 <meta name="claude:search" content="Landing page commerciale de PRIME ENERGY, une solution de supervision de l'énergie électrique pour les sites raccordés en moyenne tension : centrale de mesure DIRIS, automate Siemens S7-1200, écran tactile (IHM) sur site et application web sur le réseau du site. Le visiteur découvre les mesures en temps réel, le bilan par poste horaire, les rapports PDF et l'estimation de la facture MT, puis demande une démo. Style éditorial vert et noir avec blocs de couleur décalés, menu latéral et animations au défilement.">
 <meta name="description" content="PRIME ENERGY supervise l'énergie électrique des sites en moyenne tension : mesures en temps réel, bilan par poste horaire, rapports PDF et estimation de la facture MT, sur écran tactile et application web.">
@@ -392,10 +394,11 @@
         </ul>
       </div>
       <form class="form rv" id="form" novalidate>
-        <label>Nom<input name="nom" autocomplete="name" required></label>
-        <label>Société<input name="societe" autocomplete="organization"></label>
+        <label>Nom<input name="nom" autocomplete="name" maxlength="80" required></label>
+        <label>Société<input name="societe" autocomplete="organization" maxlength="100"></label>
         <label>Téléphone<input name="tel" type="tel" autocomplete="tel" required></label>
-        <label>Votre besoin<textarea name="msg" rows="4"></textarea></label>
+        <label>Votre besoin<textarea name="msg" rows="4" maxlength="800"></textarea></label>
+        <label class="hp" aria-hidden="true">Site web<input name="website" tabindex="-1" autocomplete="off"></label>
         <button class="pill pill-fill" type="submit">Envoyer sur WhatsApp</button>
         <p class="form-note" id="formNote" role="status"></p>
       </form>
@@ -414,8 +417,8 @@
     <div class="foot-grid">
       <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span><div><small>Téléphone</small><b><a href="tel:+212666641272">+212 666 641 272</a></b></div></div>
       <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><div><small>E-mail</small><b><a href="mailto:contact@prime-energy.ma">contact@prime-energy.ma</a></b></div></div>
-      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Adresse</small><b><a href="https://www.google.com/maps/search/?api=1&amp;query=10+rue+Zaid+Ibn+Rifaa+Maarif+Casablanca" target="_blank" rel="noopener">10, rue Ibnou Rifai, 3<sup>e</sup> étage droite, Maârif, Casablanca, Maroc</a></b></div></div>
-      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M9 17h6"/></svg></span><div><small>Société mère</small><b><a href="https://primeautomation.ma" target="_blank" rel="noopener">PRIME AUTOMATION SERVICES</a></b></div></div>
+      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Adresse</small><b><a href="https://www.google.com/maps/search/?api=1&amp;query=10+rue+Zaid+Ibn+Rifaa+Maarif+Casablanca" target="_blank" rel="noopener noreferrer">10, rue Ibnou Rifai, 3<sup>e</sup> étage droite, Maârif, Casablanca, Maroc</a></b></div></div>
+      <div class="foot-item"><span class="foot-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 9h1M14 9h1M9 13h1M14 13h1M9 17h6"/></svg></span><div><small>Société mère</small><b><a href="https://primeautomation.ma" target="_blank" rel="noopener noreferrer">PRIME AUTOMATION SERVICES</a></b></div></div>
     </div>
       <div class="foot-map"><iframe title="Plan d'accès : 10, rue Ibnou Rifai, Maârif, Casablanca" src="https://www.google.com/maps?q=10+rue+Zaid+Ibn+Rifaa,+Maarif,+Casablanca&amp;z=16&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
     </div>
