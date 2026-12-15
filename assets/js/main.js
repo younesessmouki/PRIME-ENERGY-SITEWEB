@@ -1,36 +1,42 @@
 {
+  // feature cards: on-site touch screen (IHM), then the three web app pages
   const cards = [
-    { cls: 'c0', t1: 'Tableau de bord', t2: 'en temps réel', img: 'app-accueil.svg',
-      alt: 'Page Accueil de l’application : énergie et coût du jour et du mois, courbes de consommation, puissance souscrite et mesures instantanées',
-      p: "La page Accueil montre l'état de votre installation. L'automate lit la centrale DIRIS A40 en continu et affiche l'énergie et le coût du jour et du mois, la consommation jour par jour et mois par mois, et sa répartition entre heures normales, creuses et de pointe. Un encadré compare votre maximum appelé à la puissance souscrite, pour voir venir un dépassement avant qu'il arrive.",
-      li: ['Énergie et coût du jour et du mois, en kWh et en DH HT', 'Courbes de consommation journalière et mensuelle', 'Répartition HN, HC et HP du mois en cours', 'Puissance souscrite, maximum enregistré et marge disponible', 'Mesures instantanées : puissance, cos φ, tension, courant et index'] },
-    { cls: 'c1', t1: 'Facturation', t2: 'automatique', img: 'app-facturation.svg', doc: 'facture-exemple.svg',
-      alt: 'Page Facturation de l’application : énergie par poste tarifaire, redevances, TVA et détail de facturation',
-      p: "La page Facturation calcule votre facture d'électricité moyenne tension à partir des index relevés par l'automate. Elle valorise l'énergie par poste tarifaire, puis ajoute les redevances de puissance, d'entretien et de location du compteur, et la TVA, selon votre contrat. Vous pouvez consulter le détail ligne par ligne et la composition des coûts quand vous voulez.",
-      li: ['Estimation du mois en cours, mise à jour en continu', 'Énergie valorisée par poste : HP, HN et HC', 'Redevance de puissance, entretien et location du compteur', 'TVA calculée selon les taux paramétrés', 'Détail de facturation et facture PDF prête à imprimer'] },
-    { cls: 'c2', t1: 'Historique', t2: '& rapports', img: 'app-rapports.svg',
-      alt: 'Page Historique et rapports de l’application : synthèse de la période, puissance active, consommation horaire et cos φ',
-      p: "La page Historique & rapports reprend toutes les mesures enregistrées dans l'automate. Choisissez une journée, un mois ou une année et vous obtenez l'énergie consommée, la pointe de puissance avec son heure, le cos φ moyen et le coût de l'énergie. Les graphiques montrent les heures où vous consommez le plus, ce qui vous dit où chercher pour baisser la facture.",
-      li: ['Analyse par jour, mois ou année', 'Pointe de puissance comparée à la puissance souscrite', 'Consommation horaire par poste tarifaire', 'Suivi du cos φ avec seuil d\'alerte à 0,85', 'Rapport PDF généré en un clic'] }
+    { cls: 'c0', t1: 'IHM tactile', t2: 'sur site', img: 'ihm-mesures.webp', panel: true,
+      alt: 'Écran MESURES de l’IHM PRIME ENERGY : tensions, courants, puissances, cos φ, fréquence et état de la liaison avec la centrale DIRIS',
+      p: "L'écran tactile installé sur votre site se lit sans ordinateur. Quatre menus suffisent : MESURES pour les valeurs instantanées de la centrale DIRIS, ÉNERGIE pour le bilan du jour, du mois et de l'année, FACTURATION pour l'estimation du mois et PARAMÈTRES pour vos tarifs et votre contrat MT.",
+      li: ['Tensions U12, U23, U31 et courants I1, I2, I3', 'Puissances active, réactive et apparente, cos φ et fréquence', 'Consommation du jour et du mois par poste : HN, HP, HC', 'Estimation HT et TTC du mois, à côté du mois précédent', 'Voyant de liaison avec la centrale DIRIS'] },
+    { cls: 'c1', t1: 'Tableau de bord', t2: 'en temps réel', img: 'app-tableau-de-bord.webp',
+      alt: 'Tableau de bord de l’application web : énergie et coût du jour et du mois, consommations journalière et mensuelle, répartition tarifaire, puissance et contrat, mesures instantanées',
+      p: "Dans l'application web, la page Accueil résume votre site : énergie et coût du jour et du mois, consommation jour par jour et mois par mois, répartition entre heures normales, creuses et de pointe. Un encadré rappelle la puissance souscrite, le maximum enregistré et le cos φ moyen.",
+      li: ['Énergie et coût du jour et du mois, en kWh et en DH HT', 'Consommation journalière du mois et mensuelle de l’année', 'Répartition HN, HC et HP du mois, en kWh, en DH HT et en %', 'Puissance souscrite, maximum enregistré et cos φ moyen', 'Mesures instantanées, alerte cos φ sous 0,85 et index d’énergie'] },
+    { cls: 'c2', t1: 'Rapports', t2: 'jour, mois, année', img: 'app-rapports.webp',
+      alt: 'Page Rapports de l’application web : énergie consommée, pointe de puissance, cos φ moyen, coût par poste tarifaire et courbes de la journée',
+      p: "Choisissez une journée, un mois ou une année. Vous obtenez l'énergie consommée, la pointe de puissance avec son heure, le cos φ moyen et le coût de l'énergie pour chaque poste tarifaire. Les graphiques montrent les heures où vous consommez le plus, et le bouton « Générer rapport PDF » prépare un bilan prêt à transmettre.",
+      li: ['Analyse horaire, journalière ou mensuelle', 'Pointe de puissance avec son heure', 'Consommation et coût par poste : pointe, normales, creuses', 'Courbes de puissance moyenne et maximale', 'Rapport PDF journalier, mensuel ou annuel'] },
+    { cls: 'c3', t1: 'Estimation', t2: 'de la facture MT', img: 'app-facturation.webp', doc: 'estimation-facture-mt.svg',
+      alt: 'Page Facturation de l’application web : énergie HT, redevances, TVA, sous-total TTC et détail par poste tarifaire',
+      docAlt: 'Exemple d’estimation de facturation MT en PDF, document non contractuel',
+      p: "La page Facturation estime votre facture moyenne tension sans attendre celle du fournisseur : énergie valorisée par poste, redevance de puissance, entretien et location du compteur, puis TVA. Un clic sur « Imprimer » et l'estimation sort en PDF. Elle reste indicative : seule la facture du fournisseur fait foi.",
+      li: ['Mois en cours ou mois passé, au choix', 'Énergie HT par poste : HN, HC et HP', 'Redevances : puissance souscrite, entretien et location du compteur', 'Sous-total HT, TVA et sous-total TTC', 'Tarifs et contrat MT modifiables dans la page Paramètres'] }
   ];
   const steps = [
-    { n: '1', h: 'Compteur', sub: 'Socomec DIRIS A40', img: 'how-compteur.webp', product: true,
+    { n: '1', h: 'Centrale de mesure', sub: 'Socomec DIRIS A40', img: 'how-compteur.webp', product: true,
       alt: 'Centrale de mesure Socomec DIRIS A40',
-      p: "Installée dans votre tableau, la centrale mesure en continu toutes les grandeurs électriques et les transmet à l'automate en Modbus RTU (RS485)." },
+      p: "Installée dans votre tableau, elle mesure en continu tensions, courants, puissances, cos φ et énergie, et les transmet à l'automate en Modbus RTU (RS485)." },
     { n: '2', h: 'Automate', sub: 'Siemens S7-1200', img: 'how-automate.webp', product: true,
       alt: 'Automate Siemens S7-1200 sur rail DIN',
-      p: "Il interroge la centrale chaque seconde, enregistre l'historique et calcule les index, les coûts et la facture." },
-    { n: '3', h: 'Application web', sub: 'PRIME ENERGY', img: 'how-appareils.webp', product: true,
-      alt: 'Application accessible sur ordinateur, portable, tablette et smartphone',
-      p: "Hébergée par l'automate, elle s'ouvre dans un navigateur sur PC, tablette ou smartphone : temps réel, historique et facturation au même endroit." }
+      p: "Il lit la centrale en continu, enregistre l'historique dans sa mémoire et calcule la consommation et le coût de chaque poste horaire." },
+    { n: '3', h: 'IHM et application web', sub: 'PRIME ENERGY', img: 'ihm-energie.webp', product: true,
+      alt: 'Écran ÉNERGIE de l’IHM PRIME ENERGY : consommation par poste horaire du jour et du mois, et consommation mensuelle de l’année',
+      p: "Sur place, l'écran tactile affiche les mesures et le bilan. Depuis un ordinateur du réseau du site, l'application web ajoute l'historique, les rapports PDF et l'estimation de la facture." }
   ];
   const who = [
     { cls: 'a', img: 'pourqui-industrie.webp', alt: 'Atelier industriel automatisé avec armoires électriques, robots et ligne de convoyage',
-      t1: 'Industrie', t2: '& usines', p: "Suivez la consommation par atelier ou par machine et repérez les postes qui coûtent le plus." },
+      t1: 'Industrie', t2: '& usines', p: "Suivez la puissance appelée, le cos φ et la part des heures de pointe, et chiffrez votre facture du mois avant de la recevoir." },
     { cls: 'b', img: 'pourqui-immeuble.webp', alt: 'Hôpital moderne à plusieurs ailes',
-      t1: 'Hôpitaux', t2: '& bâtiments publics', p: "Un compteur par aile, par service ou par bâtiment : vous savez ce que consomment le bloc opératoire, la climatisation ou l'éclairage, et vous répartissez les coûts sur des mesures réelles." },
+      t1: 'Hôpitaux', t2: '& bâtiments publics', p: "Des bâtiments qui consomment jour et nuit : suivez la consommation par poste horaire, gardez l'historique de chaque mois et comparez l'estimation à la facture du fournisseur." },
     { cls: 'c', img: 'pourqui-station.webp', alt: 'Station de pompage avec groupes motopompes et armoire de commande équipée d’une centrale de mesure',
-      t1: 'Stations', t2: '& sites techniques', p: "Stations de pompage, de traitement ou sites techniques : suivez l'énergie de chaque site depuis l'application, même à distance." }
+      t1: 'Stations', t2: '& sites techniques', p: "Stations de pompage ou de traitement : contrôlez sur place, sur l'écran tactile, la puissance, le cos φ et la consommation du jour, et gardez un rapport de chaque mois." }
   ];
   const I = 'assets/img/';
 
@@ -42,7 +48,7 @@
         <ul>${c.li.map(x => `<li>${x}</li>`).join('')}</ul>
         <a class="pill pill-line" href="#contact">Voir une démo</a>
       </div>
-      <div class="card-img"><figure class="screen"><div class="bar"><i></i><i></i><i></i></div><img class="zoomable" src="${I + c.img}" alt="${c.alt}" loading="lazy"></figure>${c.doc ? `<img class="doc zoomable" src="${I + c.doc}" alt="Exemple de facture PDF générée automatiquement" loading="lazy">` : ''}<button class="zoom-btn" type="button" data-src="${I + c.img}" data-alt="${c.alt}"><span class="zb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="zb-t">Voir l'image</span></button></div>
+      <div class="card-img"><figure class="screen${c.panel ? ' panel' : ''}">${c.panel ? '' : '<div class="bar"><i></i><i></i><i></i></div>'}<img class="zoomable" src="${I + c.img}" alt="${c.alt}" loading="lazy"></figure>${c.doc ? `<img class="doc zoomable" src="${I + c.doc}" alt="${c.docAlt}" loading="lazy">` : ''}<button class="zoom-btn" type="button" data-src="${I + c.img}" data-alt="${c.alt}"><span class="zb-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="zb-t">Voir l'image</span></button></div>
     </article>`).join('');
 
   // "Comment ça marche": animated schema (media row with data links, text row below)
@@ -231,6 +237,6 @@
 (() => {
   const el = document.querySelector('.hc-kwh');
   if (!el || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  let v = 1248;
+  let v = 1267;
   setInterval(() => { v += 1 + Math.floor(Math.random() * 3); el.textContent = v.toLocaleString('fr-FR'); }, 2600);
 })();
