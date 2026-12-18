@@ -974,3 +974,9 @@ main section:not(.hero) .pill,.form .pill{min-height:40px;padding:0 20px;font-si
 .hero .rv{transition-delay:.55s}.hero .actions.rv{transition-delay:.65s}
 .hc1{transition-delay:.8s}.hc2{transition-delay:.9s}.hc3{transition-delay:1s}
 .form .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+/* mobile hero: title, description and buttons first, visual below */
+@media (max-width:900px){
+  .hero-art{order:1}
+  .hero-text{order:0;padding:28px 20px 44px}
+  .hero-art{padding:56px 0 56px}
+}
